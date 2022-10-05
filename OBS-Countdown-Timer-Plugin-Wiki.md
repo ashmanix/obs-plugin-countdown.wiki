@@ -26,4 +26,4 @@ You can choose what to display on the Text Source (hours, minutes and or seconds
 The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out.
 
 ### Switch Scene
-The `Scene` feature allows you to switch to a scene when the timer runs out. Click the checkbox next to the **Scene** dropdown to enable it. Select the source you wish to switch automatically to once the timer runs out.
+The `Scene` feature allows you to switch to a scene when the timer runs out. Click the checkbox next to the `Scene` dropdown to enable it. Select the source you wish to switch automatically to once the timer runs out.
