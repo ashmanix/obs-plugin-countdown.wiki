@@ -1,5 +1,3 @@
-# OBS Countdown Timer Plugin Wiki
-
 Welcome to the wiki!
 
 ## Installation
