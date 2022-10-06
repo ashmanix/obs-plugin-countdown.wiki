@@ -10,7 +10,6 @@ To use the plugin:
 1. Add an `OBS Text Source` to your scene.
 1. Select the `Docks` menu and click on `Countdown Timer`. (This should display the countdown dockable widget on screen)
 1. Either keep the plugin as a floating window or dock it on the OBS screen by dragging to a relevant area.
-1. Add an `OBS Text Source` to the scene you wish to have the countdown timer on.
 1. On the plugin select the text source, you created in step 1, from the `Source` dropdown menu.
 1. Set the hours, minutes and seconds in the edit fields. 
 1. Click the `set/reset` button (left button) to set the time to the timer and text field.
