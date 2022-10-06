@@ -1,4 +1,6 @@
-Welcome to the wiki!
+# Welcome To The Wiki!
+
+![Full Screenshot](https://github.com/ashmanix/obs-plugin-countdown/blob/master/images/fullScreenshot.png)
 
 ## Installation
 
