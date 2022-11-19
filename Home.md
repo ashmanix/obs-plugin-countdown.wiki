@@ -9,15 +9,29 @@ To install the plugin, run the installer for your operating system. These are av
 ## Usage Guide
 
 To use the plugin:
+### General Settings
 1. Add an `OBS Text Source` to your scene.
 1. Select the `Docks` menu and click on `Countdown Timer`. (This should display the countdown dockable widget on screen)
 1. Either keep the plugin as a floating window or dock it on the OBS screen by dragging to a relevant area.
 1. On the plugin select the text source, you created in step 1, from the `Source` dropdown menu.
+1. You have two ways to set the timer:
+     1. [Option 1](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-1---set-hoursminutesseconds) - Set the counter by manually setting the number of hours, minutes and seconds.
+     1. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a time for the timer to countdown to.
+
+#### Countdown Option 1 - Set Hours/Minutes/Seconds
+1. Click on the `h/m/s` tab to manually set the counter time.
 1. Set the hours, minutes and seconds in the edit fields. 
 1. Click the `set/reset` button (left button) to set the time to the timer and text field.
 1. Click the `play` button (right button) to start the timer.
 1. Clicking the `pause` button will pause the timer. To continue press the `play` button again.
 1. After pausing, clicking the `set/reset` button will reset the timer to the time in the input fields.
+
+#### Countdown Option 2 - Set Time to Countdown to
+1. Click on the `time` tab to set the time.
+1. In the time edit field set what time (up to midnight) you want to count down to. 
+1. Click the `play` button (right button) to start the timer.
+1. Clicking the `stop` button will pause the timer. To continue press the `play` button again. This will update the timer and carry on counting down.
+
 
 ### Options
 
@@ -28,3 +42,11 @@ The `End Message` feature will play a measure when the timer hits zero. Click th
 
 ### Switch Scene
 The `Scene` feature allows you to switch to a scene when the timer runs out. Click the checkbox next to the `Scene` dropdown to enable it. Select the source you wish to switch automatically to once the timer runs out.
+
+### Hotkeys
+You can set the following hotkeys:
+- Start Countdown Timer - `h/m/s` start button
+- Pause Countdown Timer - `h/m/s` pause button
+- Set Countdown Timer - `h/m/s` set button
+- Start Countdown To Time - `time` start button
+- Stop Countdown To Time - `time` stop button
