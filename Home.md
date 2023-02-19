@@ -19,7 +19,7 @@ To use the plugin:
      1. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a time for the timer to countdown to.
 
 #### Countdown Option 1 - Set Hours/Minutes/Seconds
-1. Click on the `h/m/s` tab to manually set the counter time.
+1. Click on the `period` tab to manually set the counter time.
 1. Set the hours, minutes and seconds in the edit fields. 
 1. Click the `set/reset` button (left button) to set the time to the timer and text field.
 1. Click the `play` button (right button) to start the timer.
@@ -45,8 +45,8 @@ The `Scene` feature allows you to switch to a scene when the timer runs out. Cli
 
 #### Hotkeys
 You can set the following hotkeys:
-- Start Countdown Timer - `h/m/s` start button
-- Pause Countdown Timer - `h/m/s` pause button
-- Set Countdown Timer - `h/m/s` set button
+- Start Countdown Timer - `period` start button
+- Pause Countdown Timer - `period` pause button
+- Set Countdown Timer - `period` set button
 - Start Countdown To Time - `time` start button
 - Stop Countdown To Time - `time` stop button
