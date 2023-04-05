@@ -43,7 +43,7 @@ The `End Message` feature will play a measure when the timer hits zero. Click th
 #### Switch Scene
 The `Scene` feature allows you to switch to a scene when the timer runs out. Click the checkbox next to the `Scene` dropdown to enable it. Select the source you wish to switch automatically to once the timer runs out.
 
-#### Hotkeys
+#### OBS Hotkeys
 You can set the following hotkeys:
 - Start Countdown Timer - `period` start button
 - Pause Countdown Timer - `period` pause button
