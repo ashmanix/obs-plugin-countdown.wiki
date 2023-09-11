@@ -50,3 +50,29 @@ You can set the following hotkeys:
 - Set Countdown Timer - `period` set button
 - Start Countdown To Time - `time` start button
 - Stop Countdown To Time - `time` stop button
+
+#### Websocket Hooks
+Connect to the OBS websocket connection using the instructions for Websocket here: [OBS Websocket](https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md).
+
+- The vendor name for the plugin is: `ashmanix-countdown-timer`
+- To activate a function you need to send a message with the following JSON data:
+```
+{
+    "op": 6,
+    "d": {
+        "requestType": "CallVendorRequest",
+        "requestId": "{{customId}}",
+        "requestData": {
+            "vendorName": "ashmanix-countdown-timer",
+            "requestType": "{{requestType}}"
+        }
+    }
+}
+```
+The `requestType` value will determine what function will be activated. To send a message use the above template message JSON and replace `{{custom ID}}` with a custom ID string and `{{requestType}}` with one of the request type strings listed below:
+
+- Start Countdown Timer - activates `period` start button - requestType: `period_play`
+- Pause Countdown Timer - activates `period` pause button - requestType: `period_pause`
+- Set Countdown Timer - activates `period` set button - requestType: `period_set`
+- Start Countdown To Time - activates `time` start button - requestType: `to_time_play`
+- Stop Countdown To Time - activates `time` stop button - requestType: `to_time_stop`
