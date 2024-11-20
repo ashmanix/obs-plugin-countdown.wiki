@@ -15,20 +15,20 @@ To use the plugin:
 1. Either keep the plugin as a floating window or dock it on the OBS screen by dragging to a relevant area.
 1. On the plugin select the text source, you created in step 1, from the `Source` dropdown menu.
 1. You have two ways to set the timer:
-     1. [Option 1](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-1---set-hoursminutesseconds) - Set the counter by manually setting the number of hours, minutes and seconds.
-     1. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a time for the timer to countdown to.
+     1. [Option 1](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-1---set-hoursminutesseconds) - Set the counter by manually setting the number of days, hours, minutes and seconds.
+     1. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a datetime for the timer to countdown to.
 
-#### Countdown Option 1 - Set Hours/Minutes/Seconds
-1. Click on the `period` tab to manually set the counter time.
-1. Set the hours, minutes and seconds in the edit fields. 
+#### Countdown Option 1 - Set Days/Hours/Minutes/Seconds
+1. Click on the `period` tab to manually set the counter datetime.
+1. Set the days, hours, minutes and seconds in the edit fields. 
 1. Click the `set/reset` button (left button) to set the time to the timer and text field.
 1. Click the `play` button (right button) to start the timer.
 1. Clicking the `pause` button will pause the timer. To continue press the `play` button again.
-1. After pausing, clicking the `set/reset` button will reset the timer to the time in the input fields.
+1. After pausing, clicking the `set/reset` button will reset the timer to the datetime in the input fields.
 
 #### Countdown Option 2 - Set Time to Countdown to
-1. Click on the `time` tab to set the time.
-1. In the time edit field set what time (up to midnight) you want to count down to. 
+1. Click on the `datetime` tab to set the time.
+1. In the time edit field set what date and time you want to count down to. 
 1. Click the `play` button (right button) to start the timer.
 1. Clicking the `stop` button will pause the timer. To continue press the `play` button again. This will update the timer and carry on counting down.
 
@@ -36,7 +36,7 @@ To use the plugin:
 ### Options
 
 #### Time Display Options
-You can choose what to display on the Text Source (hours, minutes and or seconds). Click on the checkbox next to the unit of time you wish to display. As an example: selecting minutes and seconds only will show the time in the `mm:ss` format. 
+You can choose what to display on the Text Source (days, hours, minutes and or seconds). Click on the checkbox next to the unit of time you wish to display. As an example: selecting minutes and seconds only will show the time in the `mm:ss` format. 
 #### End Message
 The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out.
 
