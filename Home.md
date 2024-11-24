@@ -37,6 +37,9 @@ To use the plugin:
 
 #### Time Display Options
 You can choose what to display on the Text Source (days, hours, minutes and or seconds). Click on the checkbox next to the unit of time you wish to display. As an example: selecting minutes and seconds only will show the time in the `mm:ss` format. 
+
+You can select whether to show leading zeros or not by ticking/unticking the `leading zero` tick box.
+
 #### End Message
 The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out.
 
