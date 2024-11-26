@@ -59,7 +59,7 @@ Connect to the OBS websocket connection using the instructions for Websocket her
 
 - The vendor name for the plugin is: `ashmanix-countdown-timer`
 - To activate a function you need to send a message with the following JSON data:
-```
+```JSON
 {
     "op": 6,
     "d": {
@@ -79,3 +79,23 @@ The `requestType` value will determine what function will be activated. To send 
 - Set Countdown Timer - activates `period` set button - requestType: `period_set`
 - Start Countdown To Time - activates `time` start button - requestType: `to_time_play`
 - Stop Countdown To Time - activates `time` stop button - requestType: `to_time_stop`
+- Add Time To Timer - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`
+
+An example is shown below for sending a message to add time to the timer:
+```JSON
+{
+    "op": 6,
+    "d": {
+        "requestType": "CallVendorRequest",
+        "requestId": "some-id-string",
+        "requestData": {
+            "vendorName": "ashmanix-countdown-timer",
+            "requestType": "add_time",
+            "requestData": {
+                "time_to_add": "00:01:01:01"
+            }
+
+        }
+    }
+}
+```
