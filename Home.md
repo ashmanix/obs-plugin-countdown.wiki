@@ -79,20 +79,42 @@ The `requestType` value will determine what function will be activated. To send 
 - Set Countdown Timer - activates `period` set button - requestType: `period_set`
 - Start Countdown To Time - activates `time` start button - requestType: `to_time_play`
 - Stop Countdown To Time - activates `time` stop button - requestType: `to_time_stop`
-- Add Time To Timer - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`
 
+
+
+- Add Time To Timer (v1.4.2) - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`
 An example is shown below for sending a message to add time to the timer:
 ```JSON
 {
     "op": 6,
     "d": {
         "requestType": "CallVendorRequest",
-        "requestId": "some-id-string",
+        "requestId": "{{customId}}",
         "requestData": {
             "vendorName": "ashmanix-countdown-timer",
             "requestType": "add_time",
             "requestData": {
                 "time_to_add": "00:01:01:01"
+            }
+
+        }
+    }
+}
+```
+
+-Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. 
+An example is shown below for sending a message to add time to the timer:
+```JSON
+{
+    "op": 6,
+    "d": {
+        "requestType": "CallVendorRequest",
+        "requestId": "{{customId}}",
+        "requestData": {
+            "vendorName": "ashmanix-countdown-timer",
+            "requestType": "set_time",
+            "requestData": {
+                "time_to_set": "00:02:02:02"
             }
 
         }
