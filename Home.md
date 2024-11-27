@@ -83,8 +83,7 @@ The `requestType` value will determine what function will be activated. To send 
 
 
 
-- Add Time To Timer (v1.4.2) - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`
-    - An example is shown below for sending a message to add time to the timer:
+- Add Time To Timer (v1.4.2) - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
     ```JSON
     {
         "op": 6,
@@ -102,8 +101,7 @@ The `requestType` value will determine what function will be activated. To send 
     }
     ```
 
-- Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. 
-    - An example is shown below for sending a message to add time to the timer:
+- Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
     ```JSON
     {
         "op": 6,
