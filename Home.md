@@ -57,6 +57,7 @@ You can set the following hotkeys:
 #### Websocket Hooks
 Connect to the OBS websocket connection using the instructions for Websocket here: [OBS Websocket](https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md).
 
+#### Send Messages
 - The vendor name for the plugin is: `ashmanix-countdown-timer`
 - To activate a function you need to send a message with the following JSON data:
 ```JSON
@@ -83,41 +84,84 @@ The `requestType` value will determine what function will be activated. To send 
 
 
 - Add Time To Timer (v1.4.2) - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`
-An example is shown below for sending a message to add time to the timer:
-```JSON
-{
-    "op": 6,
-    "d": {
-        "requestType": "CallVendorRequest",
-        "requestId": "{{customId}}",
-        "requestData": {
-            "vendorName": "ashmanix-countdown-timer",
-            "requestType": "add_time",
+    - An example is shown below for sending a message to add time to the timer:
+    ```JSON
+    {
+        "op": 6,
+        "d": {
+            "requestType": "CallVendorRequest",
+            "requestId": "{{customId}}",
             "requestData": {
-                "time_to_add": "00:01:01:01"
+                "vendorName": "ashmanix-countdown-timer",
+                "requestType": "add_time",
+                "requestData": {
+                    "time_to_add": "00:01:01:01"
+                }
             }
-
         }
     }
-}
-```
+    ```
 
--Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. 
-An example is shown below for sending a message to add time to the timer:
-```JSON
-{
-    "op": 6,
-    "d": {
-        "requestType": "CallVendorRequest",
-        "requestId": "{{customId}}",
-        "requestData": {
-            "vendorName": "ashmanix-countdown-timer",
-            "requestType": "set_time",
+- Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. 
+    - An example is shown below for sending a message to add time to the timer:
+    ```JSON
+    {
+        "op": 6,
+        "d": {
+            "requestType": "CallVendorRequest",
+            "requestId": "{{customId}}",
             "requestData": {
-                "time_to_set": "00:02:02:02"
+                "vendorName": "ashmanix-countdown-timer",
+                "requestType": "set_time",
+                "requestData": {
+                    "time_to_set": "00:02:02:02"
+                }
             }
-
         }
     }
-}
-```
+    ```
+
+#### Emitted Messages
+The following are emitted from the timer:
+- Timer State Changed (v1.4.2) - emitted when the timer:
+    - Starts
+    - Pauses
+    - Stops
+    - Completes
+    - It will be in the form of:
+    ```JSON
+    {
+        "op": 5,
+        "d": {
+            "eventData": {
+                "inputName": "{{NameOfTextSource}}",
+                "inputSettings": {
+                    "text": "01:00:00:00"
+                },
+                "inputUuid": "{{customId}}"
+            },
+            "eventIntent": 8,
+            "eventType": "InputSettingsChanged"
+        }
+    }
+    ```
+- Timer Tick (v1.4.2) - emitted when the timer ticks.
+    - It will be in the form of:
+    ```JSON
+    {
+        "op": 5,
+        "d": {
+            "eventData": {
+                "eventData": {
+                    "time_display": "00:00:00:01",
+                    "time_left_ms": 1000
+                },
+                "eventType": "timer_tick",
+                "vendorName": "ashmanix-countdown-timer"
+            },
+            "eventIntent": 512,
+            "eventType": "VendorEvent"
+        }
+    }
+    ```
+
