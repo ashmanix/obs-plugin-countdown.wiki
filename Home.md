@@ -38,7 +38,12 @@ To use the plugin:
 #### Time Display Options
 You can choose what to display on the Text Source (days, hours, minutes and or seconds). Click on the checkbox next to the unit of time you wish to display. As an example: selecting minutes and seconds only will show the time in the `mm:ss` format. 
 
-You can select whether to show leading zeros or not by ticking/unticking the `leading zero` tick box.
+You can select whether to show leading zeros or not by ticking/unticking the `Leading Zero` tick box.
+
+#### Count Up
+Ticking the `Count Up` tickbox will have the timer count up to the set time. 
+- For `period` when clicking the `set` button the timer will reset to zero and then the `play` button till start the timer to count up to the set period.
+- For `datetime` clicking the `play` button will reset the timer to zero and then start counting up to the period between when the timer was started and the datetime entered in the `datetime` field.
 
 #### End Message
 The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out.
