@@ -22,7 +22,8 @@ To set up a timer do the following:
    1. [Option 1](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-1---set-hoursminutesseconds) - Set the counter by manually setting the number of days, hours, minutes and seconds.
    2. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a datetime for the timer to countdown to.
 5. You can move a timer up and down the timer list by using the `up` and `down` arrow buttons next to the timer display.
-6. To delete a timer click on the `Delete timer` button of that timer. This will be greyed out if it is the only timer in the list.
+6. Hovering over the timer display will show a tooltip summarising the settings for that timer.
+7. To delete a timer click on the `Delete timer` button of that timer. This will be greyed out if it is the only timer in the list.
 
 #### Countdown Option 1 - Set Days/Hours/Minutes/Seconds
 
