@@ -139,6 +139,7 @@ The following are emitted from the timer:
             "eventData": {
                 "inputName": "{{NameOfTextSource}}",
                 "inputSettings": {
+                    "state": "{{stateChangeType}}",
                     "text": "01:00:00:00"
                 },
                 "inputUuid": "{{customId}}"
