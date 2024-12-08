@@ -11,6 +11,7 @@ You can have multiple timers. There will always be at least one in the list.
 The main widget, that hosts the list of timers, contains the following buttons:
 - Stop All Timers - This button will stop all timers at the same time.
 - Start All Timers - This button will start all timers at the same time.
+- Add Timer - This button will add a new timer to the list.
 
 ### Timer Setup
 To set up a timer do the following:
@@ -20,6 +21,7 @@ To set up a timer do the following:
 4. You have two ways to set the timer:
    1. [Option 1](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-1---set-hoursminutesseconds) - Set the counter by manually setting the number of days, hours, minutes and seconds.
    2. [Option 2](https://github.com/ashmanix/obs-plugin-countdown/wiki/Home/_edit#countdown-option-2---set-time-to-countdown-to) - Set a datetime for the timer to countdown to.
+5. To delete a timer click on the `Delete timer` button of that timer. This will be greyed out if it is the only timer in the list.
 
 #### Countdown Option 1 - Set Days/Hours/Minutes/Seconds
 
@@ -70,7 +72,7 @@ Ticking the `Count Up` tick box will have the timer count up to the set time.
 - For `period` when clicking the `set` button the timer will reset to zero and then the `play` button till start the timer to count up to the set period.
 - For `datetime` clicking the `play` button will reset the timer to zero and then start counting up to the period between when the timer was started and the datetime entered in the `datetime` field.
 
-### OBS Hotkeys
+## OBS Hotkeys
 
 The following are the general hotkeys available for the plugin:
 
@@ -87,7 +89,7 @@ Each timer in the list will have the following hotkeys:
 - Stop Countdown To Time - `time` stop button
 - Add New Timer - `add timer` button
 
-### Websocket Hooks
+## Websocket Hooks
 
 Connect to the OBS websocket connection using the instructions for Websocket here: [OBS Websocket](https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md)
 
