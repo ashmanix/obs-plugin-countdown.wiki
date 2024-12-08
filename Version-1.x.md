@@ -137,16 +137,17 @@ The following are emitted from the timer:
         "op": 5,
         "d": {
             "eventData": {
-                "inputName": "{{NameOfTextSource}}",
-                "inputSettings": {
-                    "state": "{{stateChangeType}}",
-                    "text": "01:00:00:00"
+                "eventData": {
+                    "state": "{{stateChange}}",
+                    "text_source": "{{textSource}}",
+                    "timer_id": "{{timerID}}"
                 },
-                "inputUuid": "{{customId}}"
+                "eventType": "{{timerStateChange}}",
+                "vendorName": "ashmanix-countdown-timer"
             },
-            "eventIntent": 8,
-            "eventType": "InputSettingsChanged"
-        }
+        "eventIntent": 512,
+        "eventType": "VendorEvent"
+      }
     }
     ```
 - Timer Tick (v1.4.2) - emitted when the timer ticks.
@@ -158,7 +159,8 @@ The following are emitted from the timer:
             "eventData": {
                 "eventData": {
                     "time_display": "00:00:00:01",
-                    "time_left_ms": 1000
+                    "time_left_ms": 1000,
+                    "timer_id": "{{timerID}}"
                 },
                 "eventType": "timer_tick",
                 "vendorName": "ashmanix-countdown-timer"
