@@ -212,7 +212,7 @@ The following are emitted from each timer:
               "eventData": {
                   "time_display": "00:00:00:01",
                   "time_left_ms": 1000,
-  								"timer_id": "{{timerID}}"
+                  "timer_id": "{{timerID}}"
               },
               "eventType": "timer_tick",
               "vendorName": "ashmanix-countdown-timer"
