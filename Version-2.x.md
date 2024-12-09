@@ -130,7 +130,7 @@ The `requestType` value will determine what function will be activated. To send 
 
 
 
-- Add Time To Timer (v1.4.2) - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
+- Add Time To Timer - adds more time to the timer - requestType: `add_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
 
   ```JSON
   {
@@ -150,7 +150,7 @@ The `requestType` value will determine what function will be activated. To send 
   }
   ```
 
-- Set Timer Time (v1.4.2) - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
+- Set Timer Time - sets the timer - requestType: `set_time`, requestData.requestData: `dd:hh:mm:ss`. An example is shown below for sending a message to add time to the timer:
 
   ```JSON
   {
@@ -170,11 +170,43 @@ The `requestType` value will determine what function will be activated. To send 
   }
   ```
 
+- Start All Timers - requestType: `play_all`. An example is shown below for sending a message to add time to the timer:
+
+  ```JSON
+  {
+      "op": 6,
+      "d": {
+          "requestType": "CallVendorRequest",
+          "requestId": "{{customId}}",
+          "requestData": {
+              "vendorName": "ashmanix-countdown-timer",
+              "requestType": "play_all"
+          }
+      }
+  }
+  ```
+
+- Stop All Timers - requestType: `stop_all`. An example is shown below for sending a message to add time to the timer:
+
+  ```JSON
+  {
+      "op": 6,
+      "d": {
+          "requestType": "CallVendorRequest",
+          "requestId": "{{customId}}",
+          "requestData": {
+              "vendorName": "ashmanix-countdown-timer",
+              "requestType": "stop_all"
+          }
+      }
+  }
+  ```
+
 #### Emitted Messages
 
 The following are emitted from each timer:
 
-- Timer State Changed (v1.4.2) - emitted when the timer:
+- Timer State Changed - emitted when the timer:
 
   - Starts
   - Pauses
@@ -200,7 +232,7 @@ The following are emitted from each timer:
   }
   ```
 
-- Timer Tick (v1.4.2) - emitted when the timer ticks.
+- Timer Tick - emitted when the timer ticks.
 
   - It will be in the form of:
 
