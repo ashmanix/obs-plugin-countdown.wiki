@@ -110,12 +110,11 @@ Connect to the OBS websocket connection using the instructions for Websocket her
         "requestType": "CallVendorRequest",
         "requestId": "{{customId}}",
         "requestData": {
-          "timer"
             "vendorName": "ashmanix-countdown-timer",
             "requestType": "{{requestType}}"
             "requestData": {
-          			"timer_id": "option_timer_id"
-        		}
+                "timer_id": "option_timer_id"
+            }
         }
     }
 }
@@ -143,7 +142,7 @@ The `requestType` value will determine what function will be activated. To send 
               "vendorName": "ashmanix-countdown-timer",
               "requestType": "add_time",
               "requestData": {
-  	              "timer_id": "option_timer_id",
+  	          "timer_id": "option_timer_id",
                   "time_to_add": "00:01:01:01"
               }
           }
