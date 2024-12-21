@@ -48,6 +48,10 @@ To see the settings for each timer click on the `Settings` button with the cog i
 
 ### General
 
+#### Timer ID
+
+Modify the timer ID in the text edit field. You will get a popup warning if you try to set an ID that already exists in the list, as duplicate ID's are not allowed.
+
 #### Source
 
 From the `Source` dropdown menu select the text source you wish to use for the timer. This can be left blank if you don't want to use a text source.
