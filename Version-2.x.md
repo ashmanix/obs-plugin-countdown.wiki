@@ -60,7 +60,7 @@ From the `Source` dropdown menu select the text source you wish to use for the t
 
 #### End Message
 
-The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out.
+The `End Message` feature will play a measure when the timer hits zero. Click the tickbox next to `Message` field to enable it. Enter the message in the text field that you want displayed when the timer runs out. If you use the keyword `%time%` this will put the formatted time at the end of the timer count in place in the message.
 
 #### Scene
 
@@ -71,6 +71,8 @@ The `Scene` feature allows you to switch to a scene when the timer runs out. Cli
 You can choose what to display on the Text Source (days, hours, minutes and or seconds). Click on the checkbox next to the unit of time you wish to display. As an example: selecting minutes and seconds only will show the time in the `mm:ss` format. 
 
 You can select whether to show leading zeros or not by ticking/unticking the `Leading Zero` tick box.
+
+You can format the output of the timer where a message is shown instead where `%time%` is where the formatted time will be shown. To enable this tick the `Format Output` option and then set the timer output.
 
 ### Timer Type
 
