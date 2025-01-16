@@ -81,6 +81,8 @@ Ticking the `Count Up` tick box will have the timer count up to the set time.
 - For `period` when clicking the `set` button the timer will reset to zero and then the `play` button till start the timer to count up to the set period.
 - For `datetime` clicking the `play` button will reset the timer to zero and then start counting up to the period between when the timer was started and the datetime entered in the `datetime` field.
 
+Ticking the `Steady Second Increment (Period Timer)` option will change `Period` timer countdown from using timestamps to just incrementing the timer by 1s each timer loop. This will ensure smooth counting of the timer at the cost of accuracy.
+
 ## OBS Hotkeys
 
 The following are the general hotkeys available for the plugin:
